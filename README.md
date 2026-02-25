@@ -1,0 +1,1 @@
+## A MERN based virtual AI interviewer implemented from scratch.
